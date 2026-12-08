@@ -45,6 +45,11 @@ body {
   gap: 1rem;
 }
 
+.cv-entry-heading span {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
 .cv-entry {
   margin-bottom: 1.5rem;
 }
@@ -79,5 +84,6 @@ body {
   .cv-entry-heading span {
     display: block;
     margin-top: .15rem;
+    white-space: normal;
   }
 }
