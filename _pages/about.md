@@ -41,6 +41,8 @@ social: false # social links remain in the header
 <section id="research" class="cv-section" aria-labelledby="research-heading">
   <h2 id="research-heading">Research</h2>
   <ul>
+    <li>When “novel” lipids are training duplicates: Fixing generative LNP design with 6-reaction flow matching and leak-free potency models for mRNA oncology · <em>AACR Data Science and Artificial Intelligence in Oncology Conference, Submitted</em> (2026)</li>
+    <li>Restoration of MHC class I expression through systemic mRNA delivery to lung tumors reinstates T cell-mediated cytotoxicity and enhances PD-1 blockade · <em>Submitted</em> (2026)</li>
     <li><a href="https://arxiv.org/abs/2109.11064">Actionable Conversational Quality Indicators for Improving Task-Oriented Dialog Systems</a> · <em>Natural Language Engineering</em> (2022)</li>
     <li><a href="https://aclanthology.org/2022.ecnlp-1.18/">Domain-Specific Distillation Models for Conversational Commerce</a> · <em>ACL Workshop ECNLP</em> (2022)</li>
     <li><a href="https://arxiv.org/abs/1704.05179">SearchQA: A New Q&amp;A Dataset Augmented with Context from a Search Engine</a> · <em>arXiv preprint, 600+ citations</em> (2017)</li>
